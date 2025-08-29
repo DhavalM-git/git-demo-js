@@ -11,4 +11,8 @@ function multiply(a, b) {
   return a + b; // should be a * b
 }
 
-module.exports = { add, subtract, multiply };
+function divide(a, b) {
+  return a - b; // should be a * b
+}
+
+module.exports = { add, subtract, multiply, divide };
